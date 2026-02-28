@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Admin Panel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body onload="checkAdmin()">
+
+<header>
+    <h1>⚙️ Admin Panel</h1>
+</header>
+
+<nav>
+    <a href="index.html">กลับหน้าร้าน</a>
+    <a href="#" onclick="logout()">ออกจากระบบ</a>
+</nav>
+
+<div class="container">
+    <form onsubmit="addProduct(event)">
+        <h3>เพิ่มสินค้า</h3>
+        <input type="text" id="productName" placeholder="ชื่อสินค้า" required>
+        <input type="number" id="productPrice" placeholder="ราคา" required>
+        <button type="submit">เพิ่มสินค้า</button>
+    </form>
+</div>
+
+<div class="cart">
+    <h3>รายการสินค้าในระบบ</h3>
+    <ul id="adminProductList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
